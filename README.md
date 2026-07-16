@@ -6,6 +6,7 @@
 
 - [x] [Hijack a session](a01-broken-access-control/hijack-a-session.md) — A01 Broken Access Control
 - [x] [Insecure Direct Object References](a01-broken-access-control/insecure-direct-object-references.md) — A01 Broken Access Control
+- [x] [SQL Injection (intro)](a03-injection/sql-injection-intro.md) — A03 Injection
 
 ## Конвенції
 
