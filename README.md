@@ -6,7 +6,7 @@
 
 ### (A1) Broken Access Control — `a01-broken-access-control/`
 - [x] [Hijack a session](a01-broken-access-control/hijack-a-session.md)
-- [ ] Insecure Direct Object References
+- [x] [Insecure Direct Object References](a01-broken-access-control/insecure-direct-object-references.md)
 - [ ] Missing Function Level Access Control
 - [ ] Spoofing an Authentication Cookie
 
